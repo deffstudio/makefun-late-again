@@ -1,0 +1,9 @@
+.makefun/credentials
+.makefun/keypairs/
+makefun-compat.mjs
+u-*-kit/
+u-*-kit.tar.gz
+output/
+submission/
+__pycache__/
+*.pyc
